@@ -20,7 +20,8 @@ Learn more at:
 3. Ensure the following frameworks and a library exist in your project :
    - `CoreLocation.framework`
    - `CoreBluetooth.framework`
-4. Add the following code to initialize Cubeacon SDK in `AppDelegate` `application:didFinishLaunchingWithOptions` method :
+4. Import Cubeacon SDK using `#import <Cubeacon/Cubeacon.h>`
+5. Add the following code to initialize Cubeacon SDK in `AppDelegate` `application:didFinishLaunchingWithOptions` method :
 
     ```obj-c
     [Cubeacon initialize];
@@ -33,11 +34,11 @@ Learn more at:
         - `CBLogLevelWarning`
         - `CBLogLevelInfo`
         - `CBLogLevelDebug`
-5. Open your project settings and go to the `Capabilities` tab. Enable these modes :
+6. Open your project settings and go to the `Capabilities` tab. Enable these modes :
     * `Location updates`
     * `Uses Bluetooth LE accessories`
     * `Background fetch`
-6. Add this two lines into `info.plist` file :
+7. Add this two lines into `info.plist` file :
 
 | Key                                   | Type   | Value                                                 |
 |---------------------------------------|--------|-------------------------------------------------------|
