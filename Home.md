@@ -54,3 +54,13 @@ Learn more at:
 
 ### Changelog ###
 Read about detailed changelog [here][Changelog]
+
+[Ranging]:https://github.com/cubeacon/ios-cubeacon-sample/wiki/Ranging-Beacons
+[Monitoring]:https://github.com/cubeacon/ios-cubeacon-sample/wiki/Monitoring-Beacon
+[Notification]:https://github.com/cubeacon/ios-cubeacon-sample/wiki/Show-Notification
+[Changelog]:https://github.com/cubeacon/ios-cubeacon-sample/wiki/Changelog
+[Demos]:https://github.com/cubeacon/ios-cubeacon-sample
+[Wiki]:https://github.com/cubeacon/ios-cubeacon-sample/wiki
+[Github Release]:https://github.com/cubeacon/ios-cubeacon-sample/releases
+[AppleStore]:https://itunes.apple.com/id/app/cubeacon-tools/id953919362?mt=8
+[AppleDoc]:http://docs.cubeacon.com/sdk/ios/references/index.html
