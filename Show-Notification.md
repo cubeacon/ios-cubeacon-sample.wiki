@@ -13,9 +13,6 @@ Let’s add a notification to show up whenever user enters the range of our moni
 
 - (void)showNotificationWithMessage:(NSString *)message {
     UILocalNotification *notification = [UILocalNotification new];
-    if #available(iOS 8.2, *) {
-        notification.alertTitle = "Cubeacon"
-    }
     notification.alertBody = message;
     notification.soundName = UILocalNotificationDefaultSoundName;
     [[UIApplication sharedApplication] presentLocalNotificationNow:notification];
@@ -33,6 +30,6 @@ For example, we will show a check in timestamp when a user entering and exiting 
 }
 ```
 
-**NOTE**: We use a static string here for notification title and message. For more dynamic message, you can call some REST API to get notification parameters based on a beacon region. We recommended you to using [Mesosfer][Mesosfer] Backend as a Service to handle your beacon's storyline.
+**NOTE**: We use a static string here for notification message. For more dynamic message, you can call some REST API to get notification parameters based on a beacon region. We recommended you to using [Mesosfer][Mesosfer] Backend as a Service to handle your beacon's storyline.
 
 [Mesosfer]:https://mesosfer.com
